@@ -1,0 +1,341 @@
+{
+  "source": "INCASÒL - Estadística de fiances de lloguer",
+  "url": "https://habitatge.gencat.cat/ca/dades/indicadors_estadistiques/estadistiques_de_construccio_i_mercat_immobiliari/mercat_de_lloguer/lloguers-barcelona-per-districtes-i-barris/",
+  "period": "Mitjana anual 2025",
+  "districts": {
+    "Barcelona": {
+      "rent_2025": 1134.61,
+      "rent_2024": 1147.22
+    },
+    "Ciutat Vella": {
+      "rent_2025": 1018.85,
+      "rent_2024": 1063.55
+    },
+    "Eixample": {
+      "rent_2025": 1283.96,
+      "rent_2024": 1285.42
+    },
+    "Sants-Montjuïc": {
+      "rent_2025": 1001.04,
+      "rent_2024": 981.34
+    },
+    "Les Corts": {
+      "rent_2025": 1334.7,
+      "rent_2024": 1344.58
+    },
+    "Sarrià-Sant Gervasi": {
+      "rent_2025": 1603.74,
+      "rent_2024": 1615.69
+    },
+    "Gràcia": {
+      "rent_2025": 1082.33,
+      "rent_2024": 1151.01
+    },
+    "Horta-Guinardó": {
+      "rent_2025": 909.13,
+      "rent_2024": 924.71
+    },
+    "Nou Barris": {
+      "rent_2025": 796.21,
+      "rent_2024": 796.22
+    }
+  },
+  "neighbourhoods": {
+    "Sant Andreu": {
+      "rent_2025": 880.33,
+      "rent_2024": 923.52
+    },
+    "Sant Martí": {
+      "rent_2025": 1094.0,
+      "rent_2024": 1098.81
+    },
+    "el Raval": {
+      "rent_2025": 957.34,
+      "rent_2024": 975.42
+    },
+    "el Barri Gòtic": {
+      "rent_2025": 1172.05,
+      "rent_2024": 1195.37
+    },
+    "la Barceloneta": {
+      "rent_2025": 881.03,
+      "rent_2024": 1015.34
+    },
+    "Sant Pere, Santa Caterina i la Ribera": {
+      "rent_2025": 1081.06,
+      "rent_2024": 1130.56
+    },
+    "el Fort Pienc": {
+      "rent_2025": 1134.39,
+      "rent_2024": 1178.27
+    },
+    "la Sagrada Família": {
+      "rent_2025": 1106.99,
+      "rent_2024": 1139.79
+    },
+    "la Dreta de l'Eixample": {
+      "rent_2025": 1596.39,
+      "rent_2024": 1572.85
+    },
+    "l'Antiga Esquerra de l'Eixample": {
+      "rent_2025": 1389.21,
+      "rent_2024": 1367.99
+    },
+    "la Nova Esquerra de l'Eixample": {
+      "rent_2025": 1203.27,
+      "rent_2024": 1217.86
+    },
+    "Sant Antoni": {
+      "rent_2025": 1118.45,
+      "rent_2024": 1131.89
+    },
+    "el Poble Sec - AEI Parc Montjuïc": {
+      "rent_2025": 942.55,
+      "rent_2024": 959.22
+    },
+    "la Marina del Prat Vermell - AEI Zona Franca": {
+      "rent_2025": 1389.56,
+      "rent_2024": 751.57
+    },
+    "la Marina de Port": {
+      "rent_2025": 885.1,
+      "rent_2024": 843.34
+    },
+    "la Font de la Guatlla": {
+      "rent_2025": 1043.88,
+      "rent_2024": 1021.01
+    },
+    "Hostafrancs": {
+      "rent_2025": 959.63,
+      "rent_2024": 961.16
+    },
+    "la Bordeta": {
+      "rent_2025": 1185.81,
+      "rent_2024": 1186.39
+    },
+    "Sants - Badal": {
+      "rent_2025": 942.87,
+      "rent_2024": 966.78
+    },
+    "Sants": {
+      "rent_2025": 994.85,
+      "rent_2024": 1008.8
+    },
+    "les Corts": {
+      "rent_2025": 1298.64,
+      "rent_2024": 1276.77
+    },
+    "la Maternitat i Sant Ramon": {
+      "rent_2025": 1160.33,
+      "rent_2024": 1166.54
+    },
+    "Pedralbes": {
+      "rent_2025": 1947.79,
+      "rent_2024": 2088.15
+    },
+    "Vallvidrera, el Tibidabo i les Planes": {
+      "rent_2025": 1613.61,
+      "rent_2024": 1487.43
+    },
+    "Sarrià": {
+      "rent_2025": 1666.96,
+      "rent_2024": 1563.98
+    },
+    "les Tres Torres": {
+      "rent_2025": 2013.98,
+      "rent_2024": 2067.17
+    },
+    "Sant Gervasi - la Bonanova": {
+      "rent_2025": 1658.79,
+      "rent_2024": 1667.28
+    },
+    "Sant Gervasi - Galvany": {
+      "rent_2025": 1731.73,
+      "rent_2024": 1739.51
+    },
+    "el Putxet i el Farró": {
+      "rent_2025": 1201.97,
+      "rent_2024": 1279.47
+    },
+    "Vallcarca i els Penitents": {
+      "rent_2025": 1088.84,
+      "rent_2024": 1181.09
+    },
+    "el Coll": {
+      "rent_2025": 905.57,
+      "rent_2024": 903.91
+    },
+    "la Salut": {
+      "rent_2025": 1068.66,
+      "rent_2024": 1151.38
+    },
+    "la Vila de Gràcia": {
+      "rent_2025": 1089.93,
+      "rent_2024": 1155.69
+    },
+    "el Camp d'en Grassot i Gràcia Nova": {
+      "rent_2025": 1105.28,
+      "rent_2024": 1177.72
+    },
+    "el Baix Guinardó": {
+      "rent_2025": 997.65,
+      "rent_2024": 1017.49
+    },
+    "Can Baró": {
+      "rent_2025": 846.8,
+      "rent_2024": 917.26
+    },
+    "el Guinardó": {
+      "rent_2025": 958.54,
+      "rent_2024": 974.21
+    },
+    "la Font d'en Fargues": {
+      "rent_2025": 1044.46,
+      "rent_2024": 1088.77
+    },
+    "el Carmel": {
+      "rent_2025": 781.06,
+      "rent_2024": 796.68
+    },
+    "la Teixonera": {
+      "rent_2025": 865.16,
+      "rent_2024": 864.15
+    },
+    "Sant Genís dels Agudells": {
+      "rent_2025": 831.33,
+      "rent_2024": 798.63
+    },
+    "Montbau": {
+      "rent_2025": 869.98,
+      "rent_2024": 905.73
+    },
+    "la Vall d'Hebron": {
+      "rent_2025": 976.16,
+      "rent_2024": 1030.87
+    },
+    "la Clota": {
+      "rent_2025": 1073.66,
+      "rent_2024": 1036.61
+    },
+    "Horta": {
+      "rent_2025": 896.65,
+      "rent_2024": 915.21
+    },
+    "Vilapicina i la Torre Llobeta": {
+      "rent_2025": 887.81,
+      "rent_2024": 910.72
+    },
+    "Porta": {
+      "rent_2025": 818.77,
+      "rent_2024": 836.42
+    },
+    "el Turó de la Peira": {
+      "rent_2025": 757.2,
+      "rent_2024": 788.18
+    },
+    "Can Peguera": {
+      "rent_2025": 395.32,
+      "rent_2024": 545.62
+    },
+    "la Guineueta": {
+      "rent_2025": 902.38,
+      "rent_2024": 879.04
+    },
+    "Canyelles": {
+      "rent_2025": 791.01,
+      "rent_2024": 873.37
+    },
+    "les Roquetes": {
+      "rent_2025": 701.28,
+      "rent_2024": 721.1
+    },
+    "Verdun": {
+      "rent_2025": 759.21,
+      "rent_2024": 716.54
+    },
+    "la Prosperitat": {
+      "rent_2025": 818.6,
+      "rent_2024": 791.61
+    },
+    "la Trinitat Nova": {
+      "rent_2025": 636.12,
+      "rent_2024": 712.53
+    },
+    "Torre Baró": {
+      "rent_2025": 577.49,
+      "rent_2024": 452.65
+    },
+    "Ciutat Meridiana": {
+      "rent_2025": 600.78,
+      "rent_2024": 628.19
+    },
+    "Vallbona": {
+      "rent_2025": 697.54,
+      "rent_2024": null
+    },
+    "la Trinitat Vella": {
+      "rent_2025": 681.85,
+      "rent_2024": 658.22
+    },
+    "Baró de Viver": {
+      "rent_2025": 554.77,
+      "rent_2024": 524.3
+    },
+    "el Bon Pastor": {
+      "rent_2025": 765.54,
+      "rent_2024": 713.26
+    },
+    "la Sagrera": {
+      "rent_2025": 979.2,
+      "rent_2024": 1009.78
+    },
+    "el Congrés i els Indians": {
+      "rent_2025": 898.32,
+      "rent_2024": 945.32
+    },
+    "Navas": {
+      "rent_2025": 980.13,
+      "rent_2024": 989.81
+    },
+    "el Camp de l'Arpa del Clot": {
+      "rent_2025": 981.62,
+      "rent_2024": 982.72
+    },
+    "el Clot": {
+      "rent_2025": 966.25,
+      "rent_2024": 1032.67
+    },
+    "el Parc i la Llacuna del Poblenou": {
+      "rent_2025": 1258.12,
+      "rent_2024": 1161.66
+    },
+    "la Vila Olímpica del Poblenou": {
+      "rent_2025": 1613.36,
+      "rent_2024": 1677.17
+    },
+    "el Poblenou": {
+      "rent_2025": 1189.53,
+      "rent_2024": 1211.75
+    },
+    "Diagonal Mar i el Front Marítim del Poblenou": {
+      "rent_2025": 1731.71,
+      "rent_2024": 1359.49
+    },
+    "el Besòs i el Maresme": {
+      "rent_2025": 756.22,
+      "rent_2024": 841.68
+    },
+    "Provençals del Poblenou": {
+      "rent_2025": 1114.63,
+      "rent_2024": 1141.47
+    },
+    "Sant Martí de Provençals": {
+      "rent_2025": 1011.05,
+      "rent_2024": 998.42
+    },
+    "la Verneda i la Pau": {
+      "rent_2025": 924.0,
+      "rent_2024": 1001.31
+    }
+  }
+}
